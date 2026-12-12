@@ -1,2 +1,0 @@
-# Stempelur-md
-Bare test
